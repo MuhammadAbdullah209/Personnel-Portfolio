@@ -5,6 +5,26 @@
     font-family: 'Poppins', sans-serif;
 }
 
+/* NAME SHIMMER */
+
+.name-glow {
+    display: inline-block;
+    font-weight: 800;
+    background-image: linear-gradient(110deg, #9d4edd 0%, #7b2ff7 30%, #ff0080 70%, #7b2ff7 80%, #9d4edd 100%);
+    background-size: 250% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: nameGlow 2.5s linear infinite;
+}
+
+@keyframes nameGlow {
+    from { background-position: 100% center; }
+    to   { background-position: 0% center; }
+}
+
+
 html {
     scroll-behavior: smooth;
 }
@@ -43,6 +63,10 @@ header {
     color: #6a38c2;
     font-size: 28px;
     font-weight: bold;
+}
+
+.logo .name-glow {
+    font-weight: normal;
 }
 
 .nav-links {
@@ -824,4 +848,151 @@ body.dark-mode .project-card.featured-client {
         font-size: 0.65rem;
         padding: 4px 10px;
     }
+}
+.shimmer-text {
+    font-weight: 800;
+    background: linear-gradient(
+        90deg,
+        #7b2ff7 0%,
+        #b57bff 25%,
+        #ffffff 50%,
+        #b57bff 75%,
+        #7b2ff7 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% center;
+    }
+    100% {
+        background-position: -200% center;
+    }
+}
+.name-glow {
+    display: inline-block;
+    font-weight: 800;
+    background-image: linear-gradient(110deg, #6a38c2 0%, #6a38c2 40%, #ffffff 50%, #6a38c2 60%, #6a38c2 100%) !important;
+    background-size: 250% auto !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    color: transparent !important;
+    animation: nameGlow 3s linear infinite !important;
+}
+
+body.dark-mode .name-glow {
+    background-image: linear-gradient(110deg, #9d4edd 0%, #9d4edd 40%, #ffffff 50%, #9d4edd 60%, #9d4edd 100%) !important;
+}
+
+@keyframes nameGlow {
+    from { background-position: 100% center; }
+    to   { background-position: 0% center; }
+}
+/* DOWNLOAD CV DROPDOWN */
+
+.hero-text > button,
+.hero-text > .cv-dropdown {
+    display: inline-block;
+    vertical-align: top;
+    margin: 6px 8px;
+}
+
+.cv-dropdown {
+    position: relative;
+}
+
+.hero .cv-dropdown .cv-btn {
+    background: linear-gradient(135deg, #1e6fd9, #38b6ff);
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.8rem;
+    box-shadow: 0 4px 14px rgba(30, 111, 217, 0.45);
+}
+
+.cv-caret {
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.cv-dropdown.open .cv-caret {
+    transform: rotate(180deg);
+}
+
+.cv-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%) translateY(-6px);
+    min-width: 210px;
+    background: #0f2a4a;
+    border: 1px solid #38b6ff;
+    border-radius: 14px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s;
+    z-index: 20;
+    text-align: left;
+}
+
+.cv-dropdown.open .cv-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.cv-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+a.cv-item:hover {
+    background: #1e6fd9;
+}
+
+.cv-item.disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cv-item.disabled em {
+    font-size: 0.7rem;
+    color: #8fd3ff;
+}
+
+/* VIEW MY WORK GLOW */
+
+.hero-text > button:not(.cv-btn) {
+    background: linear-gradient(135deg, #6a38c2, #a066ff);
+    box-shadow: 0 4px 14px rgba(106, 56, 194, 0.55), 0 0 18px rgba(160, 102, 255, 0.45);
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.hero-text > button:not(.cv-btn):hover {
+    box-shadow: 0 6px 20px rgba(106, 56, 194, 0.7), 0 0 28px rgba(160, 102, 255, 0.65);
+}
+
+.hero .cv-dropdown .cv-btn {
+    box-shadow: 0 4px 14px rgba(30, 111, 217, 0.45), 0 0 18px rgba(56, 182, 255, 0.45);
+}
+
+.hero .cv-dropdown .cv-btn:hover {
+    box-shadow: 0 6px 20px rgba(30, 111, 217, 0.7), 0 0 28px rgba(56, 182, 255, 0.65);
 }

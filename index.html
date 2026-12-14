@@ -7,12 +7,13 @@
     <title>Abdullah | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="details.css" />
+
 </head>
 
 <body>
 
     <header>
-        <h1 class="logo">Abdullah</h1>
+        <h1 class="logo"><span class="name-glow">Abdullah</span></h1>
 
         <!-- Hamburger -->
         <div class="hamburger" id="hamburger">
@@ -37,7 +38,7 @@
     <section id="home" class="hero">
 
         <div class="hero-text">
-            <h2>Hello, I'm Abdullah</h2>
+            <h2>Hello, I'm <span class="name-glow">Abdullah</span></h2>
             <p>A Passionate Web Developer crafting modern and responsive designs.</p>
 
             <button>
@@ -45,6 +46,18 @@
                     View My Work
                 </a>
             </button>
+
+            <div class="cv-dropdown" id="cvDropdown">
+                <button type="button" class="cv-btn" id="cvToggle" aria-haspopup="true" aria-expanded="false">
+                    Download my CV <span class="cv-caret">▾</span>
+                </button>
+                <div class="cv-menu" role="menu">
+                    <a role="menuitem" href="Assets/Muhammad_Abdullah_MERN_CV.pdf"
+                        download="Muhammad_Abdullah_MERN_Stack_CV.pdf" class="cv-item">MERN Stack CV</a>
+                    <span role="menuitem" aria-disabled="true" class="cv-item disabled">.NET CV
+                        <em>Coming soon</em></span>
+                </div>
+            </div>
         </div>
     </section>
 

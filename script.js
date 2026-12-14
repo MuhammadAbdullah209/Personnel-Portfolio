@@ -168,7 +168,32 @@ function typeEffect() {
         index++;
 
         setTimeout(typeEffect, 80);
+
+    } else {
+
+        // Restore the name-glow span so the shimmer animation works
+        heroHeading.innerHTML = "Hello, I'm <span class=\"name-glow\">Abdullah</span>";
     }
 }
 
 typeEffect();
+
+/* ========================= */
+/* DOWNLOAD CV DROPDOWN */
+/* ========================= */
+
+const cvDropdown = document.getElementById("cvDropdown");
+const cvToggle = document.getElementById("cvToggle");
+
+cvToggle.addEventListener("click", (e) => {
+    e.stopPropagation();
+    const open = cvDropdown.classList.toggle("open");
+    cvToggle.setAttribute("aria-expanded", open);
+});
+
+document.addEventListener("click", (e) => {
+    if (!cvDropdown.contains(e.target) || e.target.closest("a.cv-item")) {
+        cvDropdown.classList.remove("open");
+        cvToggle.setAttribute("aria-expanded", "false");
+    }
+});

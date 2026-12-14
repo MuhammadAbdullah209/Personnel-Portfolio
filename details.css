@@ -82,3 +82,41 @@ body.dark-mode h3,body.dark-mode .pd-nav a{color:#e5dcff}
   .two-col{grid-template-columns:1fr}
   .pd-content,.pd-nav{padding-left:6%;padding-right:6%}
 }
+@keyframes badgeShift {
+    from {
+        background-position: 0% 0;
+    }
+
+    to {
+        background-position: 200% 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-card .rainbow-badge {
+        font-size: 0.65rem;
+        padding: 4px 10px;
+    }
+}
+.shimmer-text {
+    font-weight: 800;
+    background: linear-gradient(
+        90deg,
+       #9d4edd 0%, #7b2ff7 30%, #ff0080 50%, #7b2ff7 70%, #9d4edd 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% center;
+    }
+    100% {
+        background-position: -200% center;
+    }
+}
