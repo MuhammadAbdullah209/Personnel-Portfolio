@@ -178,22 +178,3 @@ function typeEffect() {
 
 typeEffect();
 
-/* ========================= */
-/* DOWNLOAD CV DROPDOWN */
-/* ========================= */
-
-const cvDropdown = document.getElementById("cvDropdown");
-const cvToggle = document.getElementById("cvToggle");
-
-cvToggle.addEventListener("click", (e) => {
-    e.stopPropagation();
-    const open = cvDropdown.classList.toggle("open");
-    cvToggle.setAttribute("aria-expanded", open);
-});
-
-document.addEventListener("click", (e) => {
-    if (!cvDropdown.contains(e.target) || e.target.closest("a.cv-item")) {
-        cvDropdown.classList.remove("open");
-        cvToggle.setAttribute("aria-expanded", "false");
-    }
-});

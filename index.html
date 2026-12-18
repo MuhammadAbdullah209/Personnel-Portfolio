@@ -47,16 +47,14 @@
                 </a>
             </button>
 
-            <div class="cv-dropdown" id="cvDropdown">
-                <button type="button" class="cv-btn" id="cvToggle" aria-haspopup="true" aria-expanded="false">
-                    Download my CV <span class="cv-caret">▾</span>
+            <div class="cv-dropdown">
+                <button type="button" class="cv-btn"
+                    onclick="if (event.target === this) this.querySelector('a').click()">
+                    <a href="Assets/Abdullah_CV.pdf" download="Muhammad_Abdullah_CV.pdf"
+                        style="text-decoration: none; color: white;">
+                        Download my CV
+                    </a>
                 </button>
-                <div class="cv-menu" role="menu">
-                    <a role="menuitem" href="Assets/Muhammad_Abdullah_MERN_CV.pdf"
-                        download="Muhammad_Abdullah_MERN_Stack_CV.pdf" class="cv-item">MERN Stack CV</a>
-                    <span role="menuitem" aria-disabled="true" class="cv-item disabled">.NET CV
-                        <em>Coming soon</em></span>
-                </div>
             </div>
         </div>
     </section>

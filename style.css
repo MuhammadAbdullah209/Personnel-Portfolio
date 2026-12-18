@@ -918,64 +918,6 @@ body.dark-mode .name-glow {
     box-shadow: 0 4px 14px rgba(30, 111, 217, 0.45);
 }
 
-.cv-caret {
-    display: inline-block;
-    transition: transform 0.3s;
-}
-
-.cv-dropdown.open .cv-caret {
-    transform: rotate(180deg);
-}
-
-.cv-menu {
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 50%;
-    transform: translateX(-50%) translateY(-6px);
-    min-width: 210px;
-    background: #0f2a4a;
-    border: 1px solid #38b6ff;
-    border-radius: 14px;
-    overflow: hidden;
-    opacity: 0;
-    visibility: hidden;
-    transition: 0.25s;
-    z-index: 20;
-    text-align: left;
-}
-
-.cv-dropdown.open .cv-menu {
-    opacity: 1;
-    visibility: visible;
-    transform: translateX(-50%) translateY(0);
-}
-
-.cv-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    padding: 12px 16px;
-    color: white;
-    text-decoration: none;
-    font-size: 0.9rem;
-}
-
-a.cv-item:hover {
-    background: #1e6fd9;
-}
-
-.cv-item.disabled {
-    opacity: 0.55;
-    cursor: not-allowed;
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-}
-
-.cv-item.disabled em {
-    font-size: 0.7rem;
-    color: #8fd3ff;
-}
-
 /* VIEW MY WORK GLOW */
 
 .hero-text > button:not(.cv-btn) {
